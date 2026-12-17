@@ -4,4 +4,6 @@ version = "0.1.2"
 edition = "2024"
 
 [dependencies]
+argus = { git = "https://github.com/saians07/argus.git", version = "0.1.0" }
+async-trait = "0.1.92"
 polars = "0.55.2"
