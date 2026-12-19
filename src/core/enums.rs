@@ -8,3 +8,14 @@ pub enum Verdict {
     NEUTRAL,
     OK,
 }
+
+#[derive(Debug, Clone, Default)]
+pub enum Reason {
+    #[default]
+    None,
+    InsufficientBalance {
+        required: f64,
+        available: f64,
+    },
+    AllocationExhausted,
+}

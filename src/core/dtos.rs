@@ -1,6 +1,6 @@
 use rust_decimal::Decimal;
 
-use crate::core::enums::Verdict;
+use crate::core::enums::{Reason, Verdict};
 
 #[derive(Debug, Clone, Default)]
 pub struct TradingContext {
@@ -39,7 +39,7 @@ pub struct MarketSnapshot {
 #[derive(Debug, Clone, Default)]
 pub struct Signal {
     pub verdict: Verdict,
-    pub reason: String,
+    pub reason: Reason,
 }
 
 #[derive(Debug, Clone, Default)]
