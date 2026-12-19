@@ -6,4 +6,5 @@ pub enum Verdict {
     FLATTEN,
     #[default]
     NEUTRAL,
+    OK,
 }
