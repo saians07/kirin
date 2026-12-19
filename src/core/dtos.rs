@@ -16,13 +16,14 @@ pub struct TradingContext {
 pub struct TradingConfig {
     pub is_halted: bool,
     pub is_flattened: bool,
-    pub max_amount: Decimal, // limit of the asset's value able to be transacted
+    pub max_values: Decimal, // limit of the asset's value able to be transacted
     pub min_transaction: Decimal, // the minimal amount to be sent (avoid lot size block)
 }
 
 #[derive(Debug, Clone, Default)]
 pub struct Position {
-    pub total_amount: Decimal,
+    pub bought_amount: Decimal,  // includes the one on limit sell order
+    pub ordered_amount: Decimal, // the one on limit buy order
 }
 
 #[derive(Debug, Clone, Default)]
