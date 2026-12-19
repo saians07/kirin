@@ -7,6 +7,7 @@ pub enum Verdict {
     #[default]
     NEUTRAL,
     OK,
+    NO,
 }
 
 #[derive(Debug, Clone, Default)]
